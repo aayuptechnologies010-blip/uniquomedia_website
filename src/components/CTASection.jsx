@@ -99,8 +99,10 @@ export const CTASection = () => {
                 Launch Your Campaign Today
               </PremiumButton>
               <PremiumButton href="https://wa.me/919170471804" variant="secondary" icon="none" className="text-sm px-7 py-4 justify-center">
-                <MessageCircle className="w-4 h-4 mr-2 text-[#00E5A3]" />
-                Direct WhatsApp Channel
+                <span className="inline-flex items-center gap-2 whitespace-nowrap">
+                  <MessageCircle className="w-4 h-4 shrink-0 text-[#00E5A3]" />
+                  <span>Direct WhatsApp Channel</span>
+                </span>
               </PremiumButton>
             </motion.div>
           </div>
