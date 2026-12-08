@@ -60,9 +60,9 @@ const YoutubeIcon = () => (
 );
 
 const socialLinks = [
-  { icon: InstagramIcon, name: 'Instagram', href: 'https://instagram.com' },
+  { icon: InstagramIcon, name: 'Instagram', href: 'https://www.instagram.com/uniqomedia.in/' },
   { icon: FacebookIcon, name: 'Facebook', href: 'https://facebook.com' },
-  { icon: LinkedinIcon, name: 'LinkedIn', href: 'https://linkedin.com' },
+  { icon: LinkedinIcon, name: 'LinkedIn', href: 'https://www.linkedin.com/company/145548787/' },
   { icon: YoutubeIcon, name: 'YouTube', href: 'https://youtube.com' },
 ];
 
